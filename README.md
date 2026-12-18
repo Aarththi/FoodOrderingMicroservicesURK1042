@@ -1,5 +1,3 @@
-# FoodOrderingMicroservicesURK1042
-Microservices-Based Food Ordering Application
 # Food Ordering System Using Microservices
 
 ## Project Overview
