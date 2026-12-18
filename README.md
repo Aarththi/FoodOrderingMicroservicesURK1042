@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online Food Ordering System: Microservices Flask Activity
 
 This project splits the same eight features of the monolithic food ordering application into **eight independent services and one API gateway**. Each service is its own small Flask application with its own port and its own SQLite database. It matches the slides *From Monolith to Microservices*.
@@ -151,3 +152,7 @@ Each business capability is a separate application with its own process, its own
 - Screenshot of the gateway page showing the restaurants and service health
 - Screenshot of `/api/health` while one service is stopped
 - A short note answering Exercise 1 and explaining why this application is microservices
+=======
+# FoodOrderingMicroservicesURK1042
+Microservices-Based Food Ordering Application
+>>>>>>> 522a92c22ca68c09cda2127de7f53e43915571c1
