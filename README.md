@@ -155,4 +155,46 @@ Each business capability is a separate application with its own process, its own
 =======
 # FoodOrderingMicroservicesURK1042
 Microservices-Based Food Ordering Application
+<<<<<<< HEAD
 >>>>>>> 522a92c22ca68c09cda2127de7f53e43915571c1
+=======
+# Food Ordering System Using Microservices
+
+## Project Overview
+A microservices-based food ordering application developed using Python and Flask.
+
+## Microservices
+1. API Gateway
+2. User Service
+3. Restaurant Service
+4. Menu Service
+5. Cart Service
+6. Order Service
+7. Payment Service
+8. Tracking Service
+9. Delivery Service
+
+## Technologies Used
+- Python
+- Flask
+- REST API
+- Requests
+- Git and GitHub
+
+## How to Run
+1. Install dependencies:
+   `pip install -r requirements.txt`
+2. Start all services:
+   `python run_all.py`
+3. Open another terminal and run:
+   `python smoke_test.py`
+
+## Testing
+All smoke tests passed successfully.
+
+## Author
+Aarththi
+
+## Register Number
+URK24CS1042
+>>>>>>> 1ea756435dfe71bcb7036fa9a571ad3a95043de5
